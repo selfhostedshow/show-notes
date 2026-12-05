@@ -7,9 +7,10 @@
 
 ## About this episode
 
-Chris joins Mike for the start of their new bi-weekly schedule to unpack Anthropic’s massive training burn rate, Dario Amodei’s push for a regulatory ceasefire, and why big AI labs are terrified of open-source models like Qwen and DeepSeek. Plus, war stories of "over-cautious" AI agents blocking drive formats, a shakeup at NVIDIA, and how Mike had an agent submit his new game to the App Store.
+Chris Fisher returns to talk AI economics, open models, and the realities of agent-assisted development. Plus, Mike shares how an AI agent helped submit his new game to the App Store.
 
 ## Your hosts
+* [Chris Fisher](https://coder.show/hosts/chrislas)
 * [Michael Dominick](https://coder.show/hosts/michael)
 
 ## Sponsored by
