@@ -3,7 +3,7 @@
 <iframe src="https://player.fireside.fm/v3/MLf2ZzhC+0HvupYUJ?accent=DC2626&theme=dark" title="Podcast Audio Player" width="100%" height="200" frameborder="0" scrolling="no"></iframe>
 
 * Air Date: 2026-12-04
-* Duration: 54 mins 49 secs
+* Duration: 55 mins 49 secs
 
 ## About this episode
 
