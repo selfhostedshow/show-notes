@@ -55,7 +55,7 @@ We've collected too many picks... so we made an end-of-year Pickstravaganza!
   * [Acronux](https://acronux.yourlore.life "Acronux") — An offline, Linux-exclusive PDF editing application.
   * [Concord](https://github.com/chojs23/concord "Concord") — A feature-rich TUI client for Discord, written in Rust. Voice, screen share and inline images in the terminal. GPL-3.0, in nixpkgs asconcord-tui.
   * [norcalgeek's Holiday Homelab submission: openSuse Micro OS homelab where Podman is Queen!](https://holiday.jupiterbroadcasting.com/entries/1f0ceadc-7b92-41d5-9473-1bf120d1249a "norcalgeek's Holiday Homelab submission: openSuse Micro OS homelab where Podman is Queen!")
-  * [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers "f-ck_data_brokers") — A free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+  * [f*ck data brokers](https://databrokers.dev/ "f*ck data brokers") — A free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. [Source code](https://github.com/gary23w/f-ck_data_brokers).
   * [Token TV](https://github.com/click6067-ship-it/token-tv "Token TV") — Turns a ~$5 AliExpress clock into pixel pets for Claude Code and Codex that react to your agents and keep your usage limits in sight, with no firmware flashing.
   * [Token TV LCARS preview](https://forge.nimmog.uk/nimmo/token-tv-nix/-/blob/main/previews/lcars-cycle.gif "Token TV LCARS preview") — The looping LCARS GIF that runs on the Token TV clock between usage refreshes.
   * [Nous Portal](https://portal.nousresearch.com "Nous Portal") — One account for Hermes Agent, the Inference API, and Hermes Cloud. Hundreds of models, tools included, free to start.
